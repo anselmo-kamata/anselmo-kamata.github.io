@@ -1,0 +1,294 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Anselmo Kamata | IT Analyst, Service Desk L1/L2</title>
+<meta name="description" content="Anselmo Kamata, IT Analyst in Krakow. Service Desk L1/L2 with Microsoft 365, Active Directory, Entra ID, Intune and ServiceNow. ITIL 4. English C1, Portuguese native.">
+<meta property="og:type" content="website">
+<meta property="og:title" content="Anselmo Kamata | IT Analyst, Service Desk L1/L2">
+<meta property="og:description" content="Service Desk L1/L2: Microsoft 365, Active Directory, Entra ID, Intune, ServiceNow. ITIL 4. Krakow, Poland.">
+<meta property="og:url" content="https://anselmo-kamata.github.io/it-support/">
+<link rel="canonical" href="https://anselmo-kamata.github.io/it-support/">
+<style>
+:root{
+  --bg:#f6f8fb; --card:#ffffff; --ink:#0f1b2d; --muted:#51607a; --line:#dfe5ee;
+  --blue:#1257c7; --blue-soft:#e8f0fd; --navy:#0b1f3f; --green:#14804a; --green-soft:#e6f5ec;
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{margin:0;font-family:"Segoe UI",system-ui,-apple-system,Roboto,Arial,sans-serif;background:var(--bg);color:var(--ink);line-height:1.6;font-size:16px}
+a{color:var(--blue)}
+.wrap{max-width:1040px;margin:0 auto;padding:0 22px}
+nav{position:sticky;top:0;z-index:10;background:rgba(255,255,255,.94);backdrop-filter:blur(6px);border-bottom:1px solid var(--line)}
+nav .wrap{display:flex;align-items:center;justify-content:space-between;height:58px}
+nav .name{font-weight:700;letter-spacing:.2px;color:var(--navy);text-decoration:none}
+nav ul{display:flex;gap:20px;list-style:none;margin:0;padding:0;font-size:14.5px}
+nav ul a{color:var(--muted);text-decoration:none}
+nav ul a:hover{color:var(--blue)}
+header.hero{background:linear-gradient(135deg,#0b1f3f 0%,#123a73 60%,#1257c7 100%);color:#fff;padding:64px 0 58px}
+.hero .wrap{display:grid;grid-template-columns:160px 1fr;gap:38px;align-items:center}
+.hero img{width:160px;height:auto;aspect-ratio:200/267;border-radius:14px;object-fit:cover;border:4px solid rgba(255,255,255,.85);box-shadow:0 10px 30px rgba(0,0,0,.3)}
+.hero h1{margin:0 0 6px;font-size:40px;line-height:1.15}
+.hero .role{font-size:20px;font-weight:600;color:#cfe0ff;margin:0 0 14px}
+.hero p.lead{max-width:640px;margin:0 0 22px;color:#e6eefc;font-size:17px}
+.chips{display:flex;flex-wrap:wrap;gap:8px;margin-bottom:24px}
+.chip{font-size:13px;padding:5px 11px;border-radius:999px;background:rgba(255,255,255,.13);border:1px solid rgba(255,255,255,.28);color:#fff}
+.btns{display:flex;flex-wrap:wrap;gap:12px}
+.btn{display:inline-block;padding:11px 20px;border-radius:8px;font-weight:600;text-decoration:none;font-size:15px}
+.btn.primary{background:#fff;color:var(--navy)}
+.btn.ghost{border:1.5px solid rgba(255,255,255,.7);color:#fff}
+section{padding:60px 0;border-bottom:1px solid var(--line)}
+section h2{font-size:27px;margin:0 0 8px;color:var(--navy)}
+section .sub{color:var(--muted);margin:0 0 28px;max-width:720px}
+.stats{display:grid;grid-template-columns:repeat(4,1fr);gap:14px;margin-top:-34px;position:relative}
+.stat{background:var(--card);border:1px solid var(--line);border-radius:12px;padding:16px 18px;box-shadow:0 6px 18px rgba(15,27,45,.06)}
+.stat b{display:block;font-size:22px;color:var(--blue)}
+.stat span{font-size:14px;color:var(--muted)}
+.grid3{display:grid;grid-template-columns:repeat(3,1fr);gap:16px}
+.grid2{display:grid;grid-template-columns:repeat(2,1fr);gap:16px}
+.card{background:var(--card);border:1px solid var(--line);border-radius:12px;padding:20px 22px}
+.card h3{margin:0 0 8px;font-size:17px;color:var(--navy)}
+.card p{margin:0;color:var(--muted);font-size:15px}
+.tags{display:flex;flex-wrap:wrap;gap:6px;margin-top:10px}
+.tag{font-size:12.5px;background:var(--blue-soft);color:var(--blue);padding:3px 9px;border-radius:6px}
+.job{display:grid;grid-template-columns:190px 1fr;gap:24px;padding:22px 0;border-top:1px solid var(--line)}
+.job:first-of-type{border-top:0}
+.job .when{color:var(--muted);font-size:14.5px}
+.job h3{margin:0;font-size:19px}
+.job .org{color:var(--blue);font-weight:600;margin:2px 0 10px}
+.job ul{margin:0;padding-left:20px}
+.job li{margin:5px 0}
+.flow{display:grid;grid-template-columns:repeat(5,1fr);gap:10px;counter-reset:s}
+.step{background:var(--card);border:1px solid var(--line);border-radius:12px;padding:16px;position:relative}
+.step:before{counter-increment:s;content:counter(s);display:inline-grid;place-items:center;width:28px;height:28px;border-radius:50%;background:var(--blue);color:#fff;font-weight:700;font-size:14px;margin-bottom:8px}
+.step h3{margin:0 0 4px;font-size:15.5px}
+.step p{margin:0;font-size:14px;color:var(--muted)}
+details.kb{background:var(--card);border:1px solid var(--line);border-radius:12px;padding:0;margin-bottom:12px}
+details.kb summary{cursor:pointer;padding:16px 20px;font-weight:600;color:var(--navy);list-style:none;display:flex;justify-content:space-between;gap:12px}
+details.kb summary::-webkit-details-marker{display:none}
+details.kb summary:after{content:"+";color:var(--blue);font-size:20px;line-height:1}
+details.kb[open] summary:after{content:"\2212"}
+details.kb .body{padding:0 20px 18px;color:#24324a;font-size:15px}
+details.kb ol{margin:6px 0 10px;padding-left:22px}
+details.kb .meta{font-size:13px;color:var(--muted)}
+.note{font-size:13.5px;color:var(--muted);margin-top:14px}
+.yt{display:grid;grid-template-columns:1.1fr 1fr;gap:28px;align-items:start}
+.yt .badge{display:inline-block;background:var(--green-soft);color:var(--green);font-weight:600;font-size:13px;padding:4px 10px;border-radius:6px;margin-bottom:10px}
+.vids{display:grid;grid-template-columns:repeat(2,1fr);gap:12px}
+.vid{display:block;text-decoration:none;color:var(--ink);background:var(--card);border:1px solid var(--line);border-radius:10px;overflow:hidden}
+.vid img{width:100%;aspect-ratio:16/9;object-fit:cover;display:block}
+.vid div{padding:8px 10px;font-size:13.5px;line-height:1.35}
+.vid small{color:var(--muted)}
+.contact{background:var(--navy);color:#fff;border-bottom:0}
+.contact h2{color:#fff}
+.contact .sub{color:#c9d7f0}
+.contact .grid3 .card{background:rgba(255,255,255,.06);border-color:rgba(255,255,255,.18)}
+.contact .card h3{color:#fff}
+.contact .card a{color:#9cc2ff;word-break:break-all}
+footer{background:var(--navy);color:#8ea3c8;text-align:center;font-size:13px;padding:0 0 28px}
+@media (max-width:860px){
+  nav ul{display:none}
+  .hero .wrap{grid-template-columns:1fr;text-align:left}
+  .hero img{width:120px}
+  .hero h1{font-size:32px}
+  .stats{grid-template-columns:repeat(2,1fr)}
+  .grid3,.grid2,.yt{grid-template-columns:1fr}
+  .flow{grid-template-columns:1fr}
+  .job{grid-template-columns:1fr;gap:4px}
+}
+</style>
+</head>
+<body>
+
+<nav><div class="wrap">
+  <a class="name" href="#top">Anselmo Kamata</a>
+  <ul>
+    <li><a href="#skills">Skills</a></li>
+    <li><a href="#experience">Experience</a></li>
+    <li><a href="#approach">How I work</a></li>
+    <li><a href="#kb">Knowledge base</a></li>
+    <li><a href="#security">Security channel</a></li>
+    <li><a href="#contact">Contact</a></li>
+  </ul>
+</div></nav>
+
+<header class="hero" id="top"><div class="wrap">
+  <img src="photo.jpg" alt="Anselmo Kamata">
+  <div>
+    <h1>Anselmo Kamata</h1>
+    <p class="role">IT Analyst | Service Desk L1/L2</p>
+    <p class="lead">I solve IT problems for employees of large international companies: accounts and access, Microsoft 365, Windows, VPN and devices. I explain fixes in plain language in English or Portuguese, and I write things down so the next person solves it faster.</p>
+    <div class="chips">
+      <span class="chip">Microsoft 365</span><span class="chip">Active Directory</span><span class="chip">Entra ID</span><span class="chip">Intune</span><span class="chip">ServiceNow</span><span class="chip">ITIL 4</span><span class="chip">SQL fundamentals</span><span class="chip">Python</span>
+    </div>
+    <div class="btns">
+      <a class="btn primary" href="#contact">Contact me</a>
+      <a class="btn ghost" href="https://www.linkedin.com/in/anselmo-baku-kamata-b543b1199" target="_blank" rel="noopener">LinkedIn</a>
+    </div>
+  </div>
+</div></header>
+
+<div class="wrap">
+  <div class="stats">
+    <div class="stat"><b>3+ years</b><span>IT Analyst (L1/L2) at HCL Technologies</span></div>
+    <div class="stat"><b>ITIL 4</b><span>Foundation certified</span></div>
+    <div class="stat"><b>English C1</b><span>and Portuguese native</span></div>
+    <div class="stat"><b>34K+ views</b><span>on my most-watched cybersecurity video</span></div>
+  </div>
+</div>
+
+<section id="skills"><div class="wrap">
+  <h2>Skills</h2>
+  <p class="sub">The tools and areas I worked with every day on the service desk.</p>
+  <div class="grid3">
+    <div class="card"><h3>Identity and access</h3><p>Accounts, groups, password resets and MFA.</p>
+      <div class="tags"><span class="tag">Active Directory</span><span class="tag">Entra ID</span><span class="tag">MFA</span></div></div>
+    <div class="card"><h3>Microsoft 365 and Windows</h3><p>Outlook, Teams, OneDrive and SharePoint issues on Windows 10/11.</p>
+      <div class="tags"><span class="tag">Microsoft 365</span><span class="tag">Windows 10/11</span><span class="tag">Google Workspace</span></div></div>
+    <div class="card"><h3>Devices and compliance</h3><p>Device setup for new users, compliance and update checks.</p>
+      <div class="tags"><span class="tag">Intune</span><span class="tag">Defender</span><span class="tag">Laptops</span></div></div>
+    <div class="card"><h3>Network troubleshooting</h3><p>VPN, Wi-Fi, DNS and DHCP problems, remote sessions.</p>
+      <div class="tags"><span class="tag">VPN</span><span class="tag">DNS</span><span class="tag">Remote Desktop</span></div></div>
+    <div class="card"><h3>Ticketing and ITSM</h3><p>Tickets prioritised by impact and urgency, clear escalation notes, follow-up to closure.</p>
+      <div class="tags"><span class="tag">ServiceNow</span><span class="tag">Jira</span><span class="tag">ITIL 4</span></div></div>
+    <div class="card"><h3>Building with technology</h3><p>My own websites on GitHub Pages, small Python scripts, SQL fundamentals, and AI tools in daily work.</p>
+      <div class="tags"><span class="tag">GitHub</span><span class="tag">Python</span><span class="tag">SQL</span><span class="tag">Copilot</span><span class="tag">ChatGPT</span><span class="tag">Claude</span></div></div>
+  </div>
+</div></section>
+
+<section id="experience"><div class="wrap">
+  <h2>Experience</h2>
+  <p class="sub">Service desk work in an ITIL-based environment, plus a background in technical documentation.</p>
+
+  <div class="job">
+    <div class="when">10/2023 to 09/2026<br>Krakow, Poland</div>
+    <div>
+      <h3>IT Analyst (L1/L2 support)</h3>
+      <div class="org">HCL Technologies</div>
+      <ul>
+        <li>Supported employees of large international companies in retail, insurance and healthcare.</li>
+        <li>Resolved hardware, software, account and access issues through ServiceNow tickets, prioritised by impact and urgency.</li>
+        <li>Troubleshot Windows 10/11, Microsoft 365 and connectivity problems (VPN, Wi-Fi, DNS) by phone, Teams and remote session.</li>
+        <li>Managed accounts, groups and access in Active Directory and Entra ID, including password resets and MFA.</li>
+        <li>Checked device compliance and updates in Microsoft Intune and Defender and supported device setup for new users.</li>
+        <li>Wrote and updated knowledge articles so users and colleagues could solve issues faster.</li>
+        <li>Escalated complex cases to second-line teams and vendors with clear notes and followed up until closure.</li>
+      </ul>
+    </div>
+  </div>
+
+  <div class="job">
+    <div class="when">11/2021 to 09/2023<br>Krakow, Poland</div>
+    <div>
+      <h3>Assistant Architect</h3>
+      <div class="org">Karpiel Steindel</div>
+      <ul>
+        <li>Prepared technical documentation against standards and regulations.</li>
+        <li>Coordinated with clients and contractors and delivered to fixed deadlines.</li>
+      </ul>
+    </div>
+  </div>
+
+  <div class="job">
+    <div class="when">10/2017 to 06/2021</div>
+    <div>
+      <h3>Bachelor's degree in Architecture</h3>
+      <div class="org">Cracow University of Technology</div>
+    </div>
+  </div>
+</div></section>
+
+<section id="approach"><div class="wrap">
+  <h2>How I handle a ticket</h2>
+  <p class="sub">The same steps every time, whether it is a password reset or an outage that affects a whole team.</p>
+  <div class="flow">
+    <div class="step"><h3>Listen</h3><p>Get the exact error, when it started and who else is affected.</p></div>
+    <div class="step"><h3>Prioritise</h3><p>Set impact and urgency so the most critical cases go first.</p></div>
+    <div class="step"><h3>Fix</h3><p>Check the known causes first, use the knowledge base, test the fix with the user.</p></div>
+    <div class="step"><h3>Escalate</h3><p>If it needs L2 or a vendor, hand over with steps tried, logs and screenshots.</p></div>
+    <div class="step"><h3>Document</h3><p>Close with a clear note and update the article if the fix was new.</p></div>
+  </div>
+</div></section>
+
+<section id="kb"><div class="wrap">
+  <h2>Sample knowledge articles</h2>
+  <p class="sub">Short articles I wrote for this portfolio to show how I write instructions for users and colleagues.</p>
+
+  <details class="kb">
+    <summary>User cannot sign in after a new phone: reset MFA in Entra ID</summary>
+    <div class="body">
+      <p><b>Symptom:</b> the user gets a new phone and can no longer approve sign-in requests in Microsoft Authenticator.</p>
+      <ol>
+        <li>Verify the caller's identity using the company procedure before changing anything.</li>
+        <li>In the Entra admin center, open Users, find the user, then Authentication methods.</li>
+        <li>Choose "Require re-register multifactor authentication" and revoke active sessions if the old phone is lost.</li>
+        <li>Ask the user to sign in at aka.ms/mysecurityinfo and add the Authenticator app on the new phone.</li>
+        <li>Confirm a test sign-in works, then close the ticket with the steps taken.</li>
+      </ol>
+      <p class="meta">Escalate if: the account shows risky sign-ins, or the user cannot be verified.</p>
+    </div>
+  </details>
+
+  <details class="kb">
+    <summary>VPN connects but internal sites do not open</summary>
+    <div class="body">
+      <ol>
+        <li>Ask if the problem happens on home Wi-Fi only or on every network.</li>
+        <li>Disconnect and reconnect the VPN, then run <code>ipconfig /all</code> and check that the VPN adapter has an address and DNS servers.</li>
+        <li>Run <code>nslookup</code> for an internal site. If the name does not resolve, run <code>ipconfig /flushdns</code> and test again.</li>
+        <li>Check the date and time on the laptop: a wrong clock can break certificates.</li>
+        <li>If only one site fails, test it from another user or device to see if it is a server issue.</li>
+      </ol>
+      <p class="meta">Escalate to the network team with: VPN client version, adapter output, the failing address and the time of the test.</p>
+    </div>
+  </details>
+
+  <details class="kb">
+    <summary>Outlook keeps asking for the password</summary>
+    <div class="body">
+      <ol>
+        <li>Check the account in Entra ID: is it locked, or was the password changed recently?</li>
+        <li>Close Outlook and remove the old Office entries in Windows Credential Manager.</li>
+        <li>Open Outlook again and sign in with the modern sign-in window.</li>
+        <li>If it continues, create a new Outlook profile from Control Panel, Mail.</li>
+        <li>Confirm that mail sends and receives before closing the ticket.</li>
+      </ol>
+      <p class="meta">Escalate if: several users have the same problem at the same time, which points to a service issue.</p>
+    </div>
+  </details>
+</div></section>
+
+<section id="security"><div class="wrap">
+  <div class="yt">
+    <div>
+      <span class="badge">Cybersecurity education</span>
+      <h2>Cidadaos Exemplares, my YouTube channel</h2>
+      <p class="sub" style="margin-bottom:14px">I research, write, voice and edit videos in Portuguese that explain how hackers, scammers and security teams work, so ordinary people can recognise a scam before it reaches them.</p>
+      <p style="margin:0 0 10px">Topics include ethical hacking, social engineering and scams, computer viruses, reverse engineering, bug bounty hunting and real cyber attack cases. The most-watched video has more than 34,000 views.</p>
+      <p style="margin:0 0 18px">For a service desk, this means I look at a suspicious email or an unusual login request with a security mindset, and I can explain the risk to users in simple words.</p>
+      <a class="btn primary" style="background:var(--blue);color:#fff" href="https://www.youtube.com/@CidadaosExemplares" target="_blank" rel="noopener">Visit the channel</a>
+    </div>
+    <div class="vids">
+      <a class="vid" href="https://www.youtube.com/watch?v=fAYs6_LWKtQ" target="_blank" rel="noopener"><img src="https://i.ytimg.com/vi/fAYs6_LWKtQ/hqdefault.jpg" alt="" loading="lazy"><div>Every level of a hacker<br><small>34K+ views</small></div></a>
+      <a class="vid" href="https://www.youtube.com/watch?v=FxwGZNcS_do" target="_blank" rel="noopener"><img src="https://i.ytimg.com/vi/FxwGZNcS_do/hqdefault.jpg" alt="" loading="lazy"><div>Every level of an ethical hacker</div></a>
+      <a class="vid" href="https://www.youtube.com/watch?v=yVXhbdyRQk4" target="_blank" rel="noopener"><img src="https://i.ytimg.com/vi/yVXhbdyRQk4/hqdefault.jpg" alt="" loading="lazy"><div>Every level of a scammer<br><small>2.9K views</small></div></a>
+      <a class="vid" href="https://www.youtube.com/watch?v=oSjuDWr1Y0o" target="_blank" rel="noopener"><img src="https://i.ytimg.com/vi/oSjuDWr1Y0o/hqdefault.jpg" alt="" loading="lazy"><div>Every level of a cybersecurity career</div></a>
+    </div>
+  </div>
+  <p class="note">Videos are in Portuguese. Titles above are translated.</p>
+</div></section>
+
+<section class="contact" id="contact"><div class="wrap">
+  <h2>Contact</h2>
+  <p class="sub">Based in Krakow, Poland.</p>
+  <div class="grid3">
+    <div class="card"><h3>Email</h3><a href="mailto:anselmokamata24@gmail.com">anselmokamata24@gmail.com</a></div>
+    <div class="card"><h3>LinkedIn</h3><a href="https://www.linkedin.com/in/anselmo-baku-kamata-b543b1199" target="_blank" rel="noopener">linkedin.com/in/anselmo-baku-kamata-b543b1199</a></div>
+    <div class="card"><h3>GitHub</h3><a href="https://github.com/anselmo-kamata" target="_blank" rel="noopener">github.com/anselmo-kamata</a></div>
+  </div>
+</div></section>
+<footer>Anselmo Kamata, Krakow</footer>
+
+</body>
+</html>
