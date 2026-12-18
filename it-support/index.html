@@ -105,6 +105,7 @@ footer{background:var(--navy);color:#8ea3c8;text-align:center;font-size:13px;pad
   <a class="name" href="#top">Anselmo Kamata</a>
   <ul>
     <li><a href="#skills">Skills</a></li>
+    <li><a href="#homelab">Home lab</a></li>
     <li><a href="#experience">Experience</a></li>
     <li><a href="#approach">How I work</a></li>
     <li><a href="#kb">Knowledge base</a></li>
@@ -154,6 +155,28 @@ footer{background:var(--navy);color:#8ea3c8;text-align:center;font-size:13px;pad
       <div class="tags"><span class="tag">ServiceNow</span><span class="tag">Jira</span><span class="tag">ITIL 4</span></div></div>
     <div class="card"><h3>Building with technology</h3><p>My own websites on GitHub Pages, a basic understanding of scripting languages and APIs, SQL fundamentals, and AI tools in daily work.</p>
       <div class="tags"><span class="tag">GitHub</span><span class="tag">Scripting basics</span><span class="tag">APIs basics</span><span class="tag">SQL</span><span class="tag">Copilot</span><span class="tag">ChatGPT</span><span class="tag">Claude</span></div></div>
+  </div>
+</div></section>
+
+<section id="homelab"><div class="wrap">
+  <h2>My IT support home lab</h2>
+  <p class="sub">A small company network I built on my own PC to practise L1/L2 work: I break things on purpose, fix them and write each fix up as a ticket, with the real command output as evidence.</p>
+  <div class="grid3">
+    <div class="card"><h3>Windows domain</h3><p>Windows Server 2022 domain controller with Active Directory, DNS and DHCP. Ten users in four departments, AGDLP groups and a helpdesk group that can only reset passwords and unlock accounts.</p>
+      <div class="tags"><span class="tag">Active Directory</span><span class="tag">DNS</span><span class="tag">DHCP</span></div></div>
+    <div class="card"><h3>Group Policy and shares</h3><p>Password and lockout policy, screen lock, USB block and logon banner. Department folders with NTFS permissions, mapped to S: at logon. A client PC joined to the domain and checked with gpresult.</p>
+      <div class="tags"><span class="tag">GPO</span><span class="tag">NTFS</span><span class="tag">File shares</span></div></div>
+    <div class="card"><h3>Windows incidents</h3><p>Account lockout traced to its source with event 4740, disabled account, expired password, "access denied" on a share, stale DNS record, joiner and leaver requests.</p>
+      <div class="tags"><span class="tag">PowerShell</span><span class="tag">Troubleshooting</span></div></div>
+    <div class="card"><h3>Linux servers</h3><p>Ubuntu with nginx, SSH and cron. Six incidents such as a full disk, a broken web service, a failed backup job and a wrong hosts entry.</p>
+      <div class="tags"><span class="tag">Linux</span><span class="tag">systemd</span><span class="tag">nginx</span></div></div>
+    <div class="card"><h3>Ticketing</h3><p>Every Linux incident logged and closed in osTicket, with an internal note for the next technician and a plain-language reply to the user.</p>
+      <div class="tags"><span class="tag">osTicket</span><span class="tag">ITIL</span></div></div>
+    <div class="card"><h3>Helpdesk toolkit</h3><p>PowerShell functions I wrote for a first look at a slow or broken PC: health report, network path test, recent errors and temp clean-up.</p>
+      <div class="tags"><span class="tag">PowerShell</span><span class="tag">Windows 11</span></div></div>
+  </div>
+  <div class="btns" style="margin-top:18px">
+    <a class="btn" style="background:var(--navy);color:#fff" href="https://github.com/anselmo-kamata/it-support-homelab" target="_blank" rel="noopener">See the lab on GitHub</a>
   </div>
 </div></section>
 
